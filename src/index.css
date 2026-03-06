@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased bg-zinc-950 text-zinc-100;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display text-white;
+  }
+}
+
+.markdown-body {
+  @apply text-inherit;
+}
+
+.markdown-body p {
+  @apply mb-4 last:mb-0;
+}
+
+.markdown-body ul {
+  @apply list-disc pl-4 mb-4;
+}
+
+.markdown-body ol {
+  @apply list-decimal pl-4 mb-4;
+}
+
+.markdown-body code {
+  @apply bg-zinc-200 dark:bg-zinc-800 px-1 rounded text-emerald-500 font-mono text-xs;
+}
+
+.markdown-body pre {
+  @apply bg-zinc-900 text-zinc-100 p-4 rounded-xl overflow-x-auto mb-4 text-xs;
+}

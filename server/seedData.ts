@@ -1,0 +1,29 @@
+/** Seed data matching frontend mockData (without id; DB will assign _id). */
+export const seedUsers = [
+  { name: 'Alex Johnson', email: 'alex@example.edu', role: 'student' as const, avatar: 'https://picsum.photos/seed/alex/200', bio: 'Full-stack developer passionate about AI and sustainability.', skills: ['React', 'Node.js', 'Python', 'TensorFlow'], interests: ['Green Tech', 'Machine Learning', 'Open Source'], branch: 'Computer Science', year: 3, compatibility: 95, badges: ['Hackathon Pro', 'Top Contributor'] },
+  { name: 'Sarah Chen', email: 'sarah@example.edu', role: 'student' as const, avatar: 'https://picsum.photos/seed/sarah/200', bio: 'UI/UX Designer with a love for clean aesthetics and user-centric design.', skills: ['Figma', 'Adobe XD', 'CSS', 'Tailwind'], interests: ['Design Systems', 'Accessibility', 'Web3'], branch: 'Information Technology', year: 2, compatibility: 88, badges: ['Design Guru'] },
+  { name: 'Dr. Robert Miller', email: 'robert@example.edu', role: 'mentor' as const, avatar: 'https://picsum.photos/seed/robert/200', bio: 'Professor of Data Science with 15 years of industry experience.', skills: ['Data Analysis', 'R', 'Statistics', 'Leadership'], interests: ['Big Data', 'Ethics in AI'], branch: 'Data Science', year: 0, badges: ['Expert Mentor'] },
+  { name: 'Priya Sharma', email: 'priya@example.edu', role: 'student' as const, avatar: 'https://picsum.photos/seed/priya/200', bio: 'Backend enthusiast and competitive programmer.', skills: ['C++', 'Java', 'SQL', 'Docker'], interests: ['Distributed Systems', 'Cloud Computing'], branch: 'Computer Science', year: 4, compatibility: 82, badges: ['Code Master'] },
+  { name: 'Dr. Arjun Reddy', email: 'arjun@newhorizon.edu', role: 'mentor' as const, avatar: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&h=200&fit=crop', bio: 'Associate Professor at New Horizon College of Engineering. Decades of experience in Data Structures and Algorithms.', skills: ['Algorithms', 'C++', 'Java', 'Mentorship'], interests: ['Competitive Programming', 'Graph Theory'], branch: 'Computer Science', year: 0, badges: ['NHCE Faculty'] },
+  { name: 'Prof. Neha Gupta', email: 'neha@newhorizon.edu', role: 'mentor' as const, avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&h=200&fit=crop', bio: 'HOD of Information Technology at New Horizon College of Engineering. Passionate about guiding young minds.', skills: ['Blockchain', 'Cybersecurity', 'Leadership'], interests: ['Cryptography', 'Web3'], branch: 'Information Technology', year: 0, badges: ['NHCE Faculty', 'Top Mentor'] },
+  { name: 'Dr. Rajesh Kumar', email: 'rajesh@newhorizon.edu', role: 'mentor' as const, avatar: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200&h=200&fit=crop', bio: 'Senior Lecturer at New Horizon College of Engineering. IoT and Embedded Systems expert.', skills: ['IoT', 'Arduino', 'Raspberry Pi', 'Python'], interests: ['Hardware', 'Robotics'], branch: 'Electronics', year: 0, badges: ['NHCE Faculty'] },
+  { name: 'Prof. Anjali Desai', email: 'anjali@newhorizon.edu', role: 'mentor' as const, avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=200&h=200&fit=crop', bio: 'Assistant Professor at New Horizon College of Engineering. Focuses on AI and Machine Learning.', skills: ['Machine Learning', 'TensorFlow', 'Python'], interests: ['Computer Vision', 'NLP'], branch: 'Computer Science', year: 0, badges: ['NHCE Faculty'] },
+  { name: 'Rahul Sharma', email: 'rahul.s@example.edu', role: 'student' as const, avatar: 'https://images.unsplash.com/photo-1544168190-79c154273140?w=200&h=200&fit=crop', bio: 'Pre-final year student exploring mobile app development and cross-platform frameworks.', skills: ['Flutter', 'Dart', 'Firebase'], interests: ['Mobile Dev', 'Open Source'], branch: 'Information Science', year: 3, compatibility: 91, badges: ['App Builder'] },
+  { name: 'Aditi Verma', email: 'aditi.v@example.edu', role: 'student' as const, avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&h=200&fit=crop', bio: 'Aspiring Full Stack Engineer. I love building scalable backend architectures.', skills: ['Node.js', 'Express', 'MongoDB', 'AWS'], interests: ['Cloud Architecture', 'Backend Dev'], branch: 'Computer Science', year: 4, compatibility: 85, badges: ['Cloud Expert'] },
+  { name: 'Vikram Singh', email: 'vikram.s@example.edu', role: 'student' as const, avatar: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200&h=200&fit=crop', bio: 'Frontend wizard. I make things look pretty and run fast.', skills: ['React', 'Next.js', 'Tailwind', 'Framer Motion'], interests: ['UI/UX', 'Web Animation'], branch: 'Information Technology', year: 2, compatibility: 89, badges: ['UI Maestro'] }
+];
+
+export const seedProjects = [
+  { title: 'EcoTrack App', description: 'A mobile app to track personal carbon footprint using real-time data.', tags: ['Mobile', 'Sustainability', 'React Native'], members: [], status: 'ongoing' as const },
+  { title: 'Campus Marketplace', description: 'A peer-to-peer marketplace for students to buy and sell textbooks.', tags: ['Web', 'E-commerce', 'Firebase'], members: [], status: 'idea' as const },
+];
+
+export const seedEvents = [
+  { title: 'Spring Hackathon 2026', date: '2026-03-15', location: 'Main Hall', type: 'hackathon' as const },
+  { title: 'AI Ethics Workshop', date: '2026-03-20', location: 'Online', type: 'workshop' as const },
+];
+
+export const seedTasks = [
+  { title: 'Need help with CSS Grid', description: 'I am struggling with a complex layout for my portfolio.', author: 'Sarah Chen', skillsRequired: ['CSS', 'HTML'], reward: 'Coffee / Shoutout', createdAt: '2026-02-25' },
+  { title: 'Python Script Debugging', description: 'My data processing script is throwing a memory error.', author: 'Alex Johnson', skillsRequired: ['Python', 'Debugging'], reward: 'Peer Review', createdAt: '2026-02-26' },
+];
